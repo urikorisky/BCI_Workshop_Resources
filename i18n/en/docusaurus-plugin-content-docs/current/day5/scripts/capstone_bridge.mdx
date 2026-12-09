@@ -1,0 +1,18 @@
+---
+sidebar_label: "Closed-Loop LSL-to-Effector Bridge"
+sidebar_position: 1
+draft: false
+---
+import GitHubCodeViewer from '@site/src/components/GitHubCodeViewer';
+
+# Scripts — Day 5: Closed-Loop LSL-to-Effector Integration
+
+Core scripts for closing the loop between live brain/physiological features and physical effectors (from `Scripts/`):
+
+## 1. Live Neurofeedback Output & LSL Consumer Example
+<GitHubCodeViewer path="Scripts/neurofeedback_studio.py" defaultOpen={true} />
+<GitHubCodeViewer path="Scripts/biofeedback_consumer_example.py" />
+
+## 2. LSL → Arduino Serial Bridge (Servo / Stepper Control)
+<GitHubCodeViewer path="Scripts/lsl_to_serial.py" />
+<GitHubCodeViewer path="Scripts/Servo_From_Serial_Demo/Servo_From_Serial_Demo.ino" />

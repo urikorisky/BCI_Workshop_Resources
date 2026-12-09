@@ -1,0 +1,18 @@
+---
+sidebar_label: "חיבור LSL לאפקטור (Closed-Loop)"
+sidebar_position: 1
+draft: false
+---
+import GitHubCodeViewer from '@site/src/components/GitHubCodeViewer';
+
+# סקריפטים — יום 5: חיבור LSL לאפקטור פיזי
+
+סקריפטים מרכזיים לסגירת חוג הבקרה ביום הפרויקטים (מתוך `Scripts/`):
+
+## 1. מקור משוב חי (Neurofeedback / Biofeedback)
+<GitHubCodeViewer path="Scripts/neurofeedback_studio.py" defaultOpen={true} />
+<GitHubCodeViewer path="Scripts/biofeedback_consumer_example.py" />
+
+## 2. גשר LSL → Arduino Serial (שליטה בסרוו / מנוע צעד)
+<GitHubCodeViewer path="Scripts/lsl_to_serial.py" />
+<GitHubCodeViewer path="Scripts/Servo_From_Serial_Demo/Servo_From_Serial_Demo.ino" />

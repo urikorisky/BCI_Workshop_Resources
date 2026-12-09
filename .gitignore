@@ -1,0 +1,35 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+.tmp.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Arduino & Build Artifacts
+build/
+*.hex
+*.elf
+
+# Local-only hidden drafts (kept on disk, excluded from GitHub & docs)
+_local_hidden/
+
+# Docusaurus
+node_modules/
+.docusaurus/
+.cache-loader/
+
+# Large Installers / Binaries (distributed via GitHub Releases, never Git)
+*.exe
+*.msi
+*.dmg
+*.zip
+

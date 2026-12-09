@@ -1,0 +1,23 @@
+---
+sidebar_label: "ניתוח EEG ונוירופידבק"
+sidebar_position: 1
+draft: false
+---
+import GitHubCodeViewer from '@site/src/components/GitHubCodeViewer';
+
+# סקריפטים — יום 4: ניתוח EEG ונוירופידבק בזמן אמת
+
+קבצי הניתוח והנוירופידבק ליום 4 (מתוך תיקיית `Scripts/` במאגר GitHub):
+
+## 1. חקירת נתוני EEG ב-4 ערוצים (שקף 22)
+<GitHubCodeViewer path="Scripts/signal_analyzer.py" defaultOpen={true} />
+<GitHubCodeViewer path="Scripts/eeg_analysis_lab_template.py" />
+
+## 2. הדגמת זיהוי מצמוצים וסינון ארטיפקטים
+<GitHubCodeViewer path="Scripts/blink_detector_demo.py" />
+
+## 3. Neurofeedback Studio והקלטת זרמי LSL בזמן אמת
+ראו גם את [מדריך המשתמש המלא של Neurofeedback Studio](../../EEG/neurofeedback_studio_guide.md).
+
+<GitHubCodeViewer path="Scripts/neurofeedback_studio.py" />
+<GitHubCodeViewer path="Scripts/neurofeedback_recorder.py" />

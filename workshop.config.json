@@ -1,0 +1,23 @@
+{
+  "workshopTitle": "BCI Workshop",
+  "workshopTitleHe": "סדנת ממשקי מוח-מכונה (BCI)",
+  "institutionName": "Your Institution",
+  "institutionNameHe": "שם המוסד",
+  "cohortLabel": "Evergreen Template",
+  "defaultLocale": "he",
+  "githubOrg": "urikorisky",
+  "resourcesRepo": "BCI_Workshop_Resources",
+  "hubRepo": "BCI_Workshop_Hub",
+  "hardware": {
+    "ecgSensor": "ad8232",
+    "supportedEcgSensors": [
+      "ad8232",
+      "olimex"
+    ]
+  },
+  "features": {
+    "aiTutorEnabled": false,
+    "tutorEndpoint": "",
+    "cloudflareBeaconToken": ""
+  }
+}
